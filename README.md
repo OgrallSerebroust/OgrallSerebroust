@@ -101,47 +101,46 @@ Sunday                   166 commits         ███████░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   7 hrs 58 mins       ███████░░░░░░░░░░░░░░░░░░   29.47 % 
-YAML                     5 hrs 26 mins       █████░░░░░░░░░░░░░░░░░░░░   20.13 % 
-TypeScript               4 hrs 17 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.88 % 
-Bash                     1 hr 33 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
-Docker                   1 hr 27 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.39 % 
+Python                   7 hrs 49 mins       ████████░░░░░░░░░░░░░░░░░   31.48 % 
+TypeScript               4 hrs 17 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.29 % 
+YAML                     3 hrs 52 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.59 % 
+Bash                     1 hr 31 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.14 % 
+CSS                      1 hr 21 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.48 % 
 
 🔥 Editors: 
-VS Code                  23 hrs 18 mins      ██████████████████████░░░   86.16 % 
-Codex Vscode             3 hrs 44 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.84 % 
+VS Code                  21 hrs 6 mins       █████████████████████░░░░   84.93 % 
+Codex Vscode             3 hrs 44 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.07 % 
 
 🐱‍💻 Projects: 
-TaskForZemlianika        20 hrs 46 mins      ███████████████████░░░░░░   76.79 % 
-main_gate                2 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.38 % 
-AFinA                    2 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 % 
-TaskForLaretto           1 hr 31 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
+TaskForZemlianika        20 hrs 44 mins      █████████████████████░░░░   83.46 % 
+main_gate                2 hrs 32 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.22 % 
+TaskForLaretto           1 hr 33 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.29 % 
 academy                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 💻 Operating System: 
-Windows                  27 hrs 3 mins       █████████████████████████   100.00 % 
+Windows                  24 hrs 50 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 3 mins (29.77%)
+⏱ AI Coding Time: 7 hrs 52 mins (31.72%)
 
-✍️ 996 lines written by AI, 2,911 lines written by hand (25.49% AI-written)
+✍️ 996 lines written by AI, 2,699 lines written by hand (26.96% AI-written)
 
-🔤 701,907 Input Tokens, 107,644 Output Tokens
+🔤 690,319 Input Tokens, 107,154 Output Tokens
 
-💵 $7.83 Estimated AI Cost This Week
+💵 $5.63 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 114 AI Prompts
+🧠 7 AI Sessions, 113 AI Prompts
 
 GPT                      1,033 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 25.49% of written lines came from AI
-📝 Concise Prompter — average 217 characters per prompt
-🔁 Iterative Prompter — average 14 prompts per session
-🔍 Hands-On Reviewer — 78.22% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 26.96% of written lines came from AI
+📝 Concise Prompter — average 213 characters per prompt
+🔁 Iterative Prompter — average 16 prompts per session
+🔍 Hands-On Reviewer — 75.82% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
