@@ -56,13 +56,9 @@ My weekly coding statistic breakdown :muscle::
 </h2>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-156%20hrs%2031%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-8%20hrs%2035%20mins-blue?style=flat)
-
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-208.22%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-234.50%20thousand%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -79,21 +75,21 @@ My weekly coding statistic breakdown :muscle::
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                14 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
-🌆 Daytime                164 commits         ███████░░░░░░░░░░░░░░░░░░   26.62 % 
-🌃 Evening                370 commits         ███████████████░░░░░░░░░░   60.06 % 
-🌙 Night                  68 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.04 % 
+🌞 Morning                14 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.23 % 
+🌆 Daytime                175 commits         ███████░░░░░░░░░░░░░░░░░░   27.87 % 
+🌃 Evening                371 commits         ███████████████░░░░░░░░░░   59.08 % 
+🌙 Night                  68 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   92 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.94 % 
-Tuesday                  117 commits         █████░░░░░░░░░░░░░░░░░░░░   18.99 % 
-Wednesday                38 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
-Thursday                 78 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.66 % 
-Friday                   45 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.31 % 
-Saturday                 80 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.99 % 
-Sunday                   166 commits         ███████░░░░░░░░░░░░░░░░░░   26.95 % 
+Monday                   92 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.65 % 
+Tuesday                  118 commits         █████░░░░░░░░░░░░░░░░░░░░   18.79 % 
+Wednesday                38 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.05 % 
+Thursday                 81 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.90 % 
+Friday                   53 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.44 % 
+Saturday                 80 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.74 % 
+Sunday                   166 commits         ███████░░░░░░░░░░░░░░░░░░   26.43 % 
 ```
 
 
@@ -101,46 +97,42 @@ Sunday                   166 commits         ███████░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   7 hrs 49 mins       ████████░░░░░░░░░░░░░░░░░   33.60 % 
-TypeScript               4 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   18.46 % 
-YAML                     3 hrs 52 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.65 % 
-Bash                     1 hr 31 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 % 
-Docker                   1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.52 % 
+CSS                      2 hrs 12 mins       ███████████████░░░░░░░░░░   60.00 % 
+HTML                     1 hr 23 mins        █████████░░░░░░░░░░░░░░░░   37.85 % 
+Gettext Catalog          4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.10 % 
+JavaScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🔥 Editors: 
-VS Code                  19 hrs 47 mins      █████████████████████░░░░   85.04 % 
-Codex Vscode             3 hrs 28 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.96 % 
+VS Code                  3 hrs 35 mins       ████████████████████████░   97.95 % 
+Codex Vscode             4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.05 % 
 
 🐱‍💻 Projects: 
-TaskForZemlianika        20 hrs 44 mins      ██████████████████████░░░   89.12 % 
-TaskForLaretto           1 hr 33 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.72 % 
-main_gate                57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.13 % 
-academy                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+main_gate                3 hrs 40 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  23 hrs 16 mins      █████████████████████████   100.00 % 
+Windows                  3 hrs 40 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 24 mins (31.84%)
+⏱ AI Coding Time: 19 mins (9.04%)
 
-✍️ 974 lines written by AI, 1,616 lines written by hand (37.61% AI-written)
+✍️ 22 lines written by AI, 1,200 lines written by hand (1.8% AI-written)
 
-🔤 626,156 Input Tokens, 100,077 Output Tokens
+🔤 61,705 Input Tokens, 1,308 Output Tokens
 
-💵 $5.30 Estimated AI Cost This Week
+💵 $0.18 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 107 AI Prompts
+🧠 1 AI Sessions, 3 AI Prompts
 
-GPT                      1,011 lines         █████████████████████████   100.00 % 
+GPT                      22 lines            █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 37.61% of written lines came from AI
-📝 Concise Prompter — average 211 characters per prompt
-🔁 Iterative Prompter — average 18 prompts per session
-🔍 Hands-On Reviewer — 67.74% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 1.8% of written lines came from AI
+📝 Concise Prompter — average 127 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🔍 Hands-On Reviewer — 99.1% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
