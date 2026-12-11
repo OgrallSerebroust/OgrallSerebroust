@@ -101,42 +101,25 @@ Sunday                   166 commits         ███████░░░░�
 
 ```text
 💬 Programming Languages: 
-CSS                      2 hrs 12 mins       ███████████████░░░░░░░░░░   60.00 % 
-HTML                     1 hr 23 mins        █████████░░░░░░░░░░░░░░░░   37.85 % 
-Gettext Catalog          4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.10 % 
-JavaScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+HTML                     25 mins             ██████████████████░░░░░░░   73.06 % 
+CSS                      4 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.42 % 
+Gettext Catalog          4 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.22 % 
+JavaScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 35 mins       ████████████████████████░   97.95 % 
-Codex Vscode             4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.05 % 
+VS Code                  35 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-main_gate                3 hrs 40 mins       █████████████████████████   100.00 % 
+main_gate                35 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  3 hrs 40 mins       █████████████████████████   100.00 % 
+Windows                  35 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 19 mins (9.04%)
-
-✍️ 22 lines written by AI, 1,200 lines written by hand (1.8% AI-written)
-
-🔤 61,705 Input Tokens, 1,308 Output Tokens
-
-💵 $0.18 Estimated AI Cost This Week
-
-🧠 1 AI Sessions, 3 AI Prompts
-
-GPT                      22 lines            █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 1.8% of written lines came from AI
-📝 Concise Prompter — average 127 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 99.1% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
