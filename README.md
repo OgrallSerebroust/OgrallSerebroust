@@ -101,19 +101,16 @@ Sunday                   166 commits         ███████░░░░�
 
 ```text
 💬 Programming Languages: 
-HTML                     25 mins             ██████████████████░░░░░░░   73.06 % 
-CSS                      4 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.42 % 
-Gettext Catalog          4 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.22 % 
-JavaScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-VS Code                  35 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-main_gate                35 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Windows                  35 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
