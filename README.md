@@ -101,22 +101,45 @@ Sunday                   166 commits         ███████░░░░�
 
 ```text
 💬 Programming Languages: 
-No Activity Tracked This Week
+Vue                      1 hr 51 mins        █████████░░░░░░░░░░░░░░░░   36.85 % 
+Python                   1 hr 31 mins        ████████░░░░░░░░░░░░░░░░░   30.35 % 
+Other                    45 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
+YAML                     33 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.24 % 
+JavaScript               18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.22 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+VS Code                  3 hrs 54 mins       ███████████████████░░░░░░   77.77 % 
+Codex Vscode             1 hr 6 mins         ██████░░░░░░░░░░░░░░░░░░░   22.23 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+crm                      2 hrs 10 mins       ███████████░░░░░░░░░░░░░░   43.41 % 
+Bloc                     1 hr 26 mins        ███████░░░░░░░░░░░░░░░░░░   28.60 % 
+agent_core               1 hr 24 mins        ███████░░░░░░░░░░░░░░░░░░   27.99 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Windows                  5 hrs 1 min         █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 2 hrs 14 mins (44.51%)
+
+✍️ 238 lines written by AI, 29 lines written by hand (89.14% AI-written)
+
+🔤 260,290 Input Tokens, 65,609 Output Tokens
+
+💵 $4.14 Estimated AI Cost This Week
+
+🧠 2 AI Sessions, 28 AI Prompts
+
+GPT                      261 lines           █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 89.14% of written lines came from AI
+📝 Concise Prompter — average 130 characters per prompt
+🔁 Iterative Prompter — average 14 prompts per session
+🚀 High AI Trust — 14.43% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
