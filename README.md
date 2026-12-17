@@ -56,7 +56,7 @@ My weekly coding statistic breakdown :muscle::
 </h2>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-165%20hrs%2025%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-169%20hrs%203%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-11%20hrs%209%20mins-blue?style=flat)
 
@@ -101,31 +101,31 @@ Sunday                   166 commits         ███████░░░░�
 
 ```text
 💬 Programming Languages: 
-Vue                      1 hr 51 mins        █████████░░░░░░░░░░░░░░░░   36.85 % 
-Python                   1 hr 31 mins        ████████░░░░░░░░░░░░░░░░░   30.35 % 
-Other                    45 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
-YAML                     33 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.24 % 
-JavaScript               18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.22 % 
+Vue                      4 hrs 47 mins       ██████████████░░░░░░░░░░░   55.38 % 
+Python                   1 hr 41 mins        █████░░░░░░░░░░░░░░░░░░░░   19.59 % 
+YAML                     1 hr 4 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.51 % 
+Other                    45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.71 % 
+JavaScript               18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 54 mins       ███████████████████░░░░░░   77.77 % 
-Codex Vscode             1 hr 6 mins         ██████░░░░░░░░░░░░░░░░░░░   22.23 % 
+VS Code                  7 hrs 32 mins       ██████████████████████░░░   87.09 % 
+Codex Vscode             1 hr 6 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.91 % 
 
 🐱‍💻 Projects: 
-crm                      2 hrs 10 mins       ███████████░░░░░░░░░░░░░░   43.41 % 
-Bloc                     1 hr 26 mins        ███████░░░░░░░░░░░░░░░░░░   28.60 % 
-agent_core               1 hr 24 mins        ███████░░░░░░░░░░░░░░░░░░   27.99 % 
+crm                      5 hrs 7 mins        ███████████████░░░░░░░░░░   59.20 % 
+Bloc                     1 hr 57 mins        ██████░░░░░░░░░░░░░░░░░░░   22.59 % 
+agent_core               1 hr 34 mins        █████░░░░░░░░░░░░░░░░░░░░   18.21 % 
 
 💻 Operating System: 
-Windows                  5 hrs 1 min         █████████████████████████   100.00 % 
+Windows                  8 hrs 39 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 14 mins (44.51%)
+⏱ AI Coding Time: 2 hrs 14 mins (25.84%)
 
-✍️ 238 lines written by AI, 29 lines written by hand (89.14% AI-written)
+✍️ 238 lines written by AI, 55 lines written by hand (81.23% AI-written)
 
 🔤 260,290 Input Tokens, 65,609 Output Tokens
 
@@ -136,10 +136,10 @@ Windows                  5 hrs 1 min         ███████████�
 GPT                      261 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 89.14% of written lines came from AI
+🤖 AI-Driven — 81.23% of written lines came from AI
 📝 Concise Prompter — average 130 characters per prompt
 🔁 Iterative Prompter — average 14 prompts per session
-🚀 High AI Trust — 14.43% of changed lines were hand-edited
+🚀 High AI Trust — 29.08% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
