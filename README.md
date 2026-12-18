@@ -101,31 +101,31 @@ Sunday                   166 commits         ███████░░░░�
 
 ```text
 💬 Programming Languages: 
-Vue                      4 hrs 47 mins       ██████████████░░░░░░░░░░░   55.38 % 
-Python                   1 hr 41 mins        █████░░░░░░░░░░░░░░░░░░░░   19.59 % 
-YAML                     1 hr 4 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.51 % 
-Other                    45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.71 % 
-JavaScript               18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
+Vue                      7 hrs 5 mins        ████████████░░░░░░░░░░░░░   46.77 % 
+Python                   4 hrs 2 mins        ███████░░░░░░░░░░░░░░░░░░   26.61 % 
+SQL                      1 hr 16 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 % 
+YAML                     1 hr 14 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 % 
+Other                    45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
 
 🔥 Editors: 
-VS Code                  7 hrs 32 mins       ██████████████████████░░░   87.09 % 
-Codex Vscode             1 hr 6 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.91 % 
+VS Code                  14 hrs 3 mins       ███████████████████████░░   92.64 % 
+Codex Vscode             1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.36 % 
 
 🐱‍💻 Projects: 
-crm                      5 hrs 7 mins        ███████████████░░░░░░░░░░   59.20 % 
-Bloc                     1 hr 57 mins        ██████░░░░░░░░░░░░░░░░░░░   22.59 % 
-agent_core               1 hr 34 mins        █████░░░░░░░░░░░░░░░░░░░░   18.21 % 
+crm                      7 hrs 52 mins       █████████████░░░░░░░░░░░░   51.85 % 
+agent_core               5 hrs 11 mins       █████████░░░░░░░░░░░░░░░░   34.26 % 
+Bloc                     2 hrs 6 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.90 % 
 
 💻 Operating System: 
-Windows                  8 hrs 39 mins       █████████████████████████   100.00 % 
+Windows                  15 hrs 10 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 14 mins (25.84%)
+⏱ AI Coding Time: 2 hrs 14 mins (14.73%)
 
-✍️ 238 lines written by AI, 55 lines written by hand (81.23% AI-written)
+✍️ 238 lines written by AI, 484 lines written by hand (32.96% AI-written)
 
 🔤 260,290 Input Tokens, 65,609 Output Tokens
 
@@ -136,10 +136,10 @@ Windows                  8 hrs 39 mins       ███████████�
 GPT                      261 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 81.23% of written lines came from AI
+🧑‍💻 Mostly Hands-On — 32.96% of written lines came from AI
 📝 Concise Prompter — average 130 characters per prompt
 🔁 Iterative Prompter — average 14 prompts per session
-🚀 High AI Trust — 29.08% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 70.44% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
