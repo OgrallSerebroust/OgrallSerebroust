@@ -101,47 +101,47 @@ Sunday                   166 commits         ███████░░░░�
 
 ```text
 💬 Programming Languages: 
-Vue                      7 hrs 13 mins       ██████████░░░░░░░░░░░░░░░   40.70 % 
-Python                   2 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.27 % 
-YAML                     2 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.30 % 
-TypeScript               2 hrs               ███░░░░░░░░░░░░░░░░░░░░░░   11.26 % 
-SQL                      1 hr 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.83 % 
+Python                   6 hrs 51 mins       ████████░░░░░░░░░░░░░░░░░   33.78 % 
+Vue                      4 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   21.14 % 
+YAML                     2 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
+TypeScript               2 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   09.87 % 
+Other                    1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.49 % 
 
 🔥 Editors: 
-VS Code                  16 hrs 59 mins      ████████████████████████░   95.64 % 
-Codex Vscode             46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.36 % 
+VS Code                  18 hrs 46 mins      ███████████████████████░░   92.50 % 
+Codex Vscode             1 hr 31 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
 
 🐱‍💻 Projects: 
-crm                      9 hrs 34 mins       █████████████░░░░░░░░░░░░   53.86 % 
-agent_core               4 hrs 27 mins       ██████░░░░░░░░░░░░░░░░░░░   25.10 % 
-Bloc                     2 hrs 43 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.32 % 
-renovation-product-servic35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 % 
-Local                    25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.37 % 
+agent_core               8 hrs 42 mins       ███████████░░░░░░░░░░░░░░   42.86 % 
+crm                      6 hrs 58 mins       █████████░░░░░░░░░░░░░░░░   34.38 % 
+Bloc                     2 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.86 % 
+Local                    1 hr 27 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.16 % 
+renovation-product-servic35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.95 % 
 
 💻 Operating System: 
-Windows                  17 hrs 46 mins      █████████████████████████   100.00 % 
+Windows                  20 hrs 18 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 16 mins (12.76%)
+⏱ AI Coding Time: 3 hrs 57 mins (19.5%)
 
-✍️ 53 lines written by AI, 467 lines written by hand (10.19% AI-written)
+✍️ 183 lines written by AI, 732 lines written by hand (20.0% AI-written)
 
-🔤 169,563 Input Tokens, 65,337 Output Tokens
+🔤 306,503 Input Tokens, 95,508 Output Tokens
 
-💵 $6.37 Estimated AI Cost This Week
+💵 $10.26 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 26 AI Prompts
+🧠 12 AI Sessions, 49 AI Prompts
 
-GPT                      53 lines            █████████████████████████   100.00 % 
+GPT                      183 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 10.19% of written lines came from AI
-📝 Concise Prompter — average 194 characters per prompt
+🧑‍💻 Mostly Hands-On — 20.0% of written lines came from AI
+📝 Concise Prompter — average 165 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 94.59% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 87.23% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
