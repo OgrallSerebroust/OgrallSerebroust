@@ -56,9 +56,9 @@ My weekly coding statistic breakdown :muscle::
 </h2>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-192%20hrs%2017%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-198%20hrs%2012%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-20%20hrs%201%20min-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-24%20hrs%2047%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
 
@@ -101,47 +101,47 @@ Sunday                   166 commits         ███████░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   7 hrs 3 mins        █████████░░░░░░░░░░░░░░░░   36.04 % 
-Other                    4 hrs 41 mins       ██████░░░░░░░░░░░░░░░░░░░   23.98 % 
-Vue                      2 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.13 % 
-TypeScript               1 hr 47 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.16 % 
-YAML                     1 hr 43 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.79 % 
+Python                   8 hrs 50 mins       ██████████░░░░░░░░░░░░░░░   40.64 % 
+Other                    4 hrs 54 mins       ██████░░░░░░░░░░░░░░░░░░░   22.56 % 
+JSON                     2 hrs 58 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.70 % 
+YAML                     1 hr 39 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.59 % 
+Vue                      1 hr 14 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.67 % 
 
 🔥 Editors: 
-VS Code                  15 hrs 46 mins      ████████████████████░░░░░   80.60 % 
-Codex Vscode             3 hrs 47 mins       █████░░░░░░░░░░░░░░░░░░░░   19.40 % 
+VS Code                  14 hrs 59 mins      █████████████████░░░░░░░░   68.87 % 
+Codex Vscode             6 hrs 46 mins       ████████░░░░░░░░░░░░░░░░░   31.13 % 
 
 🐱‍💻 Projects: 
-agent_core               10 hrs 15 mins      █████████████░░░░░░░░░░░░   52.40 % 
-crm                      4 hrs 52 mins       ██████░░░░░░░░░░░░░░░░░░░   24.90 % 
-Local                    1 hr 54 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.73 % 
-sales-bloc               1 hr 6 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.70 % 
-Bloc                     45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.86 % 
+agent_core               11 hrs 43 mins      █████████████░░░░░░░░░░░░   53.89 % 
+agent_web_app            3 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.01 % 
+Local                    2 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.61 % 
+crm                      2 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   09.23 % 
+sales-bloc               1 hr 6 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.12 % 
 
 💻 Operating System: 
-Windows                  19 hrs 34 mins      █████████████████████████   100.00 % 
+Windows                  21 hrs 45 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 40 mins (39.19%)
+⏱ AI Coding Time: 11 hrs 53 mins (54.67%)
 
-✍️ 617 lines written by AI, 489 lines written by hand (55.79% AI-written)
+✍️ 625 lines written by AI, 878 lines written by hand (41.58% AI-written)
 
-🔤 991,338 Input Tokens, 203,865 Output Tokens
+🔤 2,193,404 Input Tokens, 361,404 Output Tokens
 
-💵 $36.41 Estimated AI Cost This Week
+💵 $74.30 Estimated AI Cost This Week
 
-🧠 22 AI Sessions, 94 AI Prompts
+🧠 42 AI Sessions, 177 AI Prompts
 
-GPT                      621 lines           █████████████████████████   100.00 % 
+GPT                      629 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 55.79% of written lines came from AI
-📄 Detailed Prompter — average 966 characters per prompt
+⚖️ Balanced with AI — 41.58% of written lines came from AI
+📚 Verbose Prompter — average 1,565 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 60.14% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 81.21% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
