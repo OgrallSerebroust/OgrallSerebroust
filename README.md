@@ -60,7 +60,7 @@ My weekly coding statistic breakdown :muscle::
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-29%20hrs%2050%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-234.50%20thousand%20lines%20of%20code-blue?style=flat)
 
@@ -68,7 +68,7 @@ My weekly coding statistic breakdown :muscle::
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 144 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 💼 Opted to Hire
  > 
@@ -101,47 +101,47 @@ Sunday                   166 commits         ███████░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   9 hrs 32 mins       ████████████░░░░░░░░░░░░░   46.07 % 
-Other                    4 hrs 12 mins       █████░░░░░░░░░░░░░░░░░░░░   20.33 % 
-JSON                     2 hrs 50 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.71 % 
-Vue                      1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.83 % 
-YAML                     1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   04.84 % 
+Python                   7 hrs 19 mins       ███████████░░░░░░░░░░░░░░   44.40 % 
+Other                    3 hrs 59 mins       ██████░░░░░░░░░░░░░░░░░░░   24.16 % 
+JSON                     2 hrs 50 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.21 % 
+Vue                      43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.42 % 
+YAML                     31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.20 % 
 
 🔥 Editors: 
-VS Code                  12 hrs 32 mins      ███████████████░░░░░░░░░░   60.58 % 
-Codex Vscode             8 hrs 9 mins        ██████████░░░░░░░░░░░░░░░   39.42 % 
+VS Code                  9 hrs 32 mins       ██████████████░░░░░░░░░░░   57.84 % 
+Codex Vscode             6 hrs 57 mins       ███████████░░░░░░░░░░░░░░   42.16 % 
 
 🐱‍💻 Projects: 
-agent_core               11 hrs 29 mins      ██████████████░░░░░░░░░░░   55.50 % 
-renovation-product-servic3 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.91 % 
-agent_web_app            3 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.80 % 
-crm                      1 hr 10 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.67 % 
-Local                    1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.19 % 
+agent_core               8 hrs 45 mins       █████████████░░░░░░░░░░░░   53.17 % 
+renovation-product-servic3 hrs 4 mins        █████░░░░░░░░░░░░░░░░░░░░   18.69 % 
+agent_web_app            3 hrs 3 mins        █████░░░░░░░░░░░░░░░░░░░░   18.59 % 
+crm                      47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
+Local                    46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.75 % 
 
 💻 Operating System: 
-Windows                  20 hrs 42 mins      █████████████████████████   100.00 % 
+Windows                  16 hrs 29 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 43 mins (71.14%)
+⏱ AI Coding Time: 12 hrs 42 mins (77.04%)
 
-✍️ 623 lines written by AI, 628 lines written by hand (49.8% AI-written)
+✍️ 136 lines written by AI, 448 lines written by hand (23.29% AI-written)
 
-🔤 5,187,816 Input Tokens, 713,040 Output Tokens
+🔤 4,741,553 Input Tokens, 646,283 Output Tokens
 
-💵 $173.44 Estimated AI Cost This Week
+💵 $161.08 Estimated AI Cost This Week
 
-🧠 45 AI Sessions, 199 AI Prompts
+🧠 38 AI Sessions, 172 AI Prompts
 
-GPT                      632 lines           █████████████████████████   100.00 % 
+GPT                      141 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 49.8% of written lines came from AI
-📚 Verbose Prompter — average 2,124 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 77.25% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 23.29% of written lines came from AI
+📚 Verbose Prompter — average 2,222 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🔍 Hands-On Reviewer — 93.27% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
